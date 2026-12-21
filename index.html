@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Festival e serate techno con My Techno Adventure. Scopri le prossime date, i biglietti e gli sconti disponibili in DM.">
+<meta name="referrer" content="no-referrer">
+<title>My Techno Adventure — Eventi e biglietti</title>
+<link rel="icon" href="assets/mta_dark.png">
+<link rel="preload" href="assets/post.jpg" as="image">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/motion.css">
+</head><body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="dm" viewBox="0 0 24 24"><path d="M21.5 2.5 15 21l-4.1-8L3 9zM10.9 13 21.5 2.5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2.3" y="2.3" width="19.4" height="19.4" rx="5.6" stroke-width="2"/><circle cx="12" cy="12" r="4.6" stroke-width="2"/><circle cx="17.9" cy="6.1" r="1.25" fill="currentColor" stroke="none"/></symbol>
+<symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.1 1.3h3.65c.25 3.03 1.9 5.12 5.19 5.48v3.73a9.5 9.5 0 0 1-5.22-1.6v7.28a6.95 6.95 0 1 1-6.97-6.94c.46 0 .92.05 1.35.13v3.86a3.24 3.24 0 1 0 1.99 3z"/></symbol>
+</defs></svg>
+<main>
+<header>
+<div class="top"><img class="logo" src="assets/mta_watermark_light.png" alt="mta."></div>
+<h1 aria-label="My Techno Adventure"><span class="line"><span>My techno</span></span> <span class="line"><span>Adventure<i class="period"></i></span></span></h1>
+</header>
+
+<section aria-label="Link di My Techno Adventure">
+<nav aria-label="Social">
+<a class="social" href="https://www.instagram.com/my.techno.adventure/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+<a class="social" id="tiktok" href="https://www.tiktok.com/@mytechnoadventure" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true"><use href="#tt"/></svg>TikTok</a>
+</nav>
+<div id="calendar-status" role="status" hidden></div>
+<h2 id="festival">Festival</h2>
+<div class="festivals" role="group" aria-labelledby="festival"></div>
+<template id="festival-card">
+  <span class="fest-logo"><img alt=""></span>
+  <span class="fest-info">
+    <span class="date"></span>
+    <span class="fest-name"></span>
+    <span class="place"><svg aria-hidden="true"><use href="#pin"/></svg><span></span></span>
+  </span>
+  <span class="fest-action">Biglietti<span class="go"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
+</template>
+<h2 id="serate">Serate in club</h2>
+<div class="events" aria-live="polite"><p>Calendario non disponibile.</p></div>
+<template id="ticket">
+<article class="ticket">
+ <span class="photo"><img alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
+ <div class="details">
+  <time class="date"></time>
+  <h3 class="name"></h3>
+  <span class="place"><svg aria-hidden="true"><use href="#pin"/></svg><span></span></span>
+  <a class="promo" href="https://ig.me/m/my.techno.adventure" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#dm"/></svg>Sconto in DM</a>
+ </div>
+ <a class="stub" target="_blank" rel="noopener noreferrer">
+  <span class="go"><svg aria-hidden="true"><use href="#arrow"/></svg></span>Biglietti
+ </a>
+</article>
+</template>
+<footer id="contatti">
+<h2>Per collaborazioni</h2>
+<p>Organizzi una serata o un festival? Raccontaci il tuo progetto.</p>
+<div class="email"><a href="mailto:mytechnoadventure@gmail.com">mytechnoadventure@gmail.com</a>
+<button id="copyEmail"><svg aria-hidden="true"><use href="#copy"/></svg>Copia</button></div>
+<div class="end"><img src="assets/mta_watermark_light.png" alt="mta."><span>© 2026 My Techno Adventure</span><a href="privacy.html">Privacy</a></div>
+</footer>
+</section>
+</main>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol></svg>
+<dialog aria-labelledby="tit"><strong id="tit"></strong><p></p><form method="dialog"><button>Chiudi</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="assets/calendario.js"></script>
+<script src="assets/site.js"></script>
+</body></html>
