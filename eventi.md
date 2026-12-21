@@ -33,7 +33,7 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Locale: Audiodrome
 - Foto: https://images.xceed.me/artists/covers/luca-agnelli-artist-xceed-cover-3557.jpg
 - Sconto in DM: -
-- Biglietti: https://xceed.me/it/torino/event/over-presenta-natale-w-luca-agnelli/252868
+- Biglietti: https://xceed.me/it/torino/event/over-presenta-natale-w-luca-agnelli/252868/channel/mytechnoadventure-r-1
 
 ### DJ Mad Dog
 
@@ -41,8 +41,8 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Ora: 23:00
 - Locale: Audiodrome
 - Foto: https://images.xceed.me/artists/covers/mad-dog-artist-xceed-cover-6da6.jpg
-- Sconto in DM: -
-- Biglietti: https://xceed.me/it/torino/event/dj-mad-dog-for-over-party/255032
+- Sconto in DM: Sì
+- Biglietti: https://xceed.me/it/torino/event/dj-mad-dog-for-over-party/255032/channel/mytechnoadventure-r-1
 
 ### Vieze Asbak
 
@@ -51,22 +51,22 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Locale: Audiodrome
 - Foto: https://images.xceed.me/artists/covers/vieze-asbak-1-artist-xceed-cover-0c49.jpg
 - Sconto in DM: -
-- Biglietti: https://xceed.me/it/torino/event/vieze-asbak-for-over-party/250127
+- Biglietti: https://xceed.me/it/torino/event/vieze-asbak-for-over-party/250127/channel/mytechnoadventure-r-1
 
 ### Human Error
 
 - Data: 2027-01-09
-- Ora: 23:59
+- Ora: 23:00
 - Locale: Audiodrome
 - Foto: https://images.xceed.me/artists/covers/human-error-artist-xceed-cover-716f.jpg
 - Sconto in DM: -
-- Biglietti: https://xceed.me/it/torino/event/human-error-for-over-party-1/257363
+- Biglietti: https://xceed.me/it/torino/event/human-error-for-over-party-1/257363/channel/mytechnoadventure-r-1
 
 ### Vendex
 
 - Data: 2027-01-29
-- Ora: 23:59
+- Ora: 23:00
 - Locale: Audiodrome
 - Foto: https://images.xceed.me/artists/covers/vendex-artist-xceed-cover-7ec7.jpg
 - Sconto in DM: -
-- Biglietti: https://xceed.me/it/torino/event/vendex-for-over-party/257364
+- Biglietti: https://xceed.me/it/torino/event/vendex-for-over-party/257364/channel/mytechnoadventure-r-1
