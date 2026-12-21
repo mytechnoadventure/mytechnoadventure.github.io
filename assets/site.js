@@ -167,12 +167,50 @@ function renderEvents(data) {
 
 let previous = null;
 let loading = false;
+let renderedDay = "";
+const romeDate = new Intl.DateTimeFormat("it-IT", {
+  timeZone: "Europe/Rome", year: "numeric", month: "2-digit", day: "2-digit"
+});
+
+function todayInRome() {
+  const parts = Object.fromEntries(romeDate.formatToParts(new Date()).map(p => [p.type, p.value]));
+  return parts.year + "-" + parts.month + "-" + parts.day;
+}
+
+function renderCalendar(fest, clubs, today) {
+  // Le date ISO si confrontano in ordine cronologico. L'ultimo giorno è incluso.
+  renderFestivals(fest.filter(e => e.end.toISOString().slice(0,10) >= today));
+  renderEvents(clubs.filter(e => e.data >= today));
+  renderedDay = today;
+}
+
+function checkDay() {
+  if (previous === null || document.hidden) return;
+  const today = todayInRome();
+  if (today !== renderedDay) {
+    const {festivals:fest, clubs} = leggiCalendario(previous);
+    renderCalendar(fest, clubs, today);
+  }
+}
+
+// La mezzanotte italiana cade sempre allo scoccare di un'ora UTC, anche con l'ora legale.
+function scheduleDayCheck() {
+  const hour = 60 * 60 * 1000;
+  setTimeout(() => {
+    checkDay();
+    scheduleDayCheck();
+  }, hour - Date.now() % hour);
+}
+scheduleDayCheck();
+document.addEventListener("visibilitychange", checkDay);
+window.addEventListener("pageshow", checkDay);
+
 function updateCalendar(text) {
   const {festivals:fest, clubs, warnings} = leggiCalendario(text);
   if (warnings.length && !fest.length && !clubs.length) throw Error(warnings[0]);
-  if (text !== previous) {
-    renderFestivals(fest);
-    renderEvents(clubs);
+  const today = todayInRome();
+  if (text !== previous || today !== renderedDay) {
+    renderCalendar(fest, clubs, today);
     previous = text;
   }
   statusBox.textContent = local || fromFile ? warnings.join(" ") : "";
