@@ -1,0 +1,77 @@
+/* Stesse misure del titolo e dei biglietti anche durante l’ingresso. */
+.line,.line>span{display:block}
+.line{overflow:clip;overflow-clip-margin:.03em}
+.skeleton{pointer-events:none;user-select:none}
+.skeleton .details{background:transparent}
+.skeleton :is(.name,.date,.place,.promo,.go){
+  background:#303030;border:none;box-shadow:none;border-radius:5px
+}
+.skeleton .date{width:24%;background:#492928}
+.skeleton .name{width:52%}
+.skeleton:nth-child(2) .name{width:43%}
+.skeleton:nth-child(3) .name{width:60%}
+.skeleton .place{width:32%}
+.skeleton .stub{color:transparent}
+.skeleton .go{border-radius:50%;background:#422625;color:transparent}
+.skeleton .photo{
+  width:100%;right:0;mask-image:none;z-index:2;
+  background:linear-gradient(108deg,transparent 30%,#fff1 47%,#ffffff1a 52%,transparent 70%);
+  transform:translateX(-100%)
+}
+.skeleton .promo{padding-block:6px}
+.skeleton .go svg{display:none}
+
+@media (prefers-reduced-motion:no-preference){
+  :root{--ease-out:cubic-bezier(.16,.88,.25,1)}
+  header:before{animation:expose 1050ms var(--ease-out) both;transform-origin:50% 35%}
+  .logo{animation:logo-in .46s var(--ease-out) both}
+  .line>span{animation:type-in .61s var(--ease-out) .09s backwards}
+  .line+.line>span{animation-delay:.19s}
+  .period{animation:beat .52s cubic-bezier(.2,.8,.2,1) .52s backwards}
+  nav .social{animation:rise .52s var(--ease-out) .16s backwards}
+  nav .social+ .social{animation-delay:.23s}
+  section>h2{animation:appear .38s ease-out .23s backwards}
+  section>h2:after{transform-origin:left;animation:draw .62s var(--ease-out) .25s backwards}
+  .events{animation:appear .38s ease-out .25s backwards}
+  .skeleton .photo{animation:scan 1.25s ease-in-out infinite}
+  .skeleton:nth-child(2) .photo{animation-delay:.1s}
+  .skeleton:nth-child(3) .photo{animation-delay:.2s}
+  .festival{animation:rise .55s var(--ease-out) .24s backwards}
+  .festival+.festival{animation-delay:.33s}
+  .festival:focus-visible{animation:none}
+  #serate:has(+.events[aria-busy="true"]):before{animation:pulse 1.1s ease-in-out infinite}
+  .ticket:not(.skeleton){
+    --offset:calc(var(--order,0) * 90ms);
+    animation:ticket-in .62s var(--ease-out) var(--offset) backwards
+  }
+  .ticket:not(.skeleton) .go{animation:beat .48s ease-out calc(var(--offset) + .21s) backwards}
+  .photo img.loaded{animation:appear .48s ease-out backwards}
+  footer{animation:rise .62s var(--ease-out) .36s backwards}
+  .social:focus-visible,.ticket:focus-within,section:focus-within .events,
+  footer:focus-within,footer:target{animation:none}
+}
+@keyframes expose{
+  from{opacity:0;transform:scale(1.075)}
+  60%{opacity:1}
+  to{opacity:1;transform:scale(1)}
+}
+@keyframes logo-in{
+  from{clip-path:inset(0 100% 0 0);opacity:0}
+  to{clip-path:inset(0);opacity:1}
+}
+@keyframes type-in{from{transform:translateY(103%)}to{transform:translateY(0)}}
+@keyframes beat{
+  0%{opacity:0;transform:scale(.3)}
+  56%{opacity:1;transform:scale(1.16)}
+  78%{transform:scale(.95)}
+  100%{transform:scale(1)}
+}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ticket-in{
+  from{opacity:0;transform:translateY(24px) scale(.98)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes scan{to{transform:translateX(100%)}}
+@keyframes pulse{50%{box-shadow:0 0 0 5px #ff403b28;opacity:.65}}
