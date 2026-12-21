@@ -35,7 +35,7 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Sconto in DM: -
 - Biglietti: https://xceed.me/it/torino/event/over-presenta-natale-w-luca-agnelli/252868/channel/mytechnoadventure-r-1
 
-### DJ Mad Dog
+### Mad Dog
 
 - Data: 2026-12-26
 - Ora: 23:00
