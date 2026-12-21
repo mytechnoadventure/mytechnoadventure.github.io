@@ -14,7 +14,7 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Città: Torino
 - Luogo: Parco Dora
 - Logo: https://howler-marketing.s3.eu-west-1.amazonaws.com/leroux/grapes-kappa-assets/home-page/logo.svg
-- Biglietti: -
+- Biglietti: https://www.howler.co.za/kff2027?rep=rebhell
 
 ### Hummingfields Festival
 
@@ -22,7 +22,7 @@ Per la foto incolla un URL HTTPS di images.xceed.me oppure ometti la riga.
 - Città: Racconigi
 - Luogo: Frazione Canapile
 - Logo: https://static.wixstatic.com/media/ed8438_7390e5b611ca4559a2890301b160cb09~mv2.png/v1/fill/w_334,h_334,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Picsart_26-09-20_17-09-52-645.png
-- Biglietti: -
+- Biglietti: https://www.ticketsms.it/event/PbqKOCXi
 
 ## Serate in club
 
